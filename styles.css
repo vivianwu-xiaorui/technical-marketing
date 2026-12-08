@@ -64,3 +64,6 @@ button.button{border:0;font-family:inherit;cursor:pointer}
 .contact-details dd{font-size:18px;overflow-wrap:anywhere}
 .contact-details a{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 .copy-emphasis{font-weight:650;color:var(--ink)}
+
+/* Tighten the space immediately below the header divider. */
+.hero{padding-top:16px}.hero-copy{justify-content:flex-start}
